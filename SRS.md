@@ -1,4 +1,4 @@
-<title>Table</title> 
+
 <style> 
   table { 
     border-collapse: collapse; 
