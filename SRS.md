@@ -1,4 +1,4 @@
-[SRS.PDF](https://github.com/Ace-Ftw/Practice/blob/8b149d852d453c052cde6f8f1f97a119592974fc/SRS.pdf)
+[SRS.PDF](file:///C:/Users/atanu/OneDrive/Desktop/srs/SRS.pdf)
 
 Name | ID
 -----|-------------
